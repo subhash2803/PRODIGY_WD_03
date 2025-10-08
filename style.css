@@ -1,0 +1,59 @@
+/* Basic layout */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+}
+
+/* Container styling */
+.container {
+  text-align: center;
+}
+
+/* Board styling */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px;
+  margin: 20px auto;
+}
+
+/* Each cell */
+.cell {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Hover effect */
+.cell:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Reset button */
+button {
+  background: white;
+  color: #ee0979;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ee0979;
+  color: white;
+}
